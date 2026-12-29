@@ -198,7 +198,7 @@
 
         #{$track} {
             color: $hover-color;
-            animation: marquee-content 2s linear infinite;
+            animation: marquee-content 4s linear infinite;
         }
     }
 
@@ -225,7 +225,7 @@
 
     #{$track} {
         color: $color;
-        animation: marquee-content 4s linear infinite;
+        animation: marquee-content 5s linear infinite;
     }
 
     // Repeats the base mixin's `:hover:not(:disabled)` selector so both rules
@@ -234,7 +234,7 @@
     // the pointer lands on the button. Re-stating the identical shorthand keeps
     // the running animation going instead of restarting it.
     &:hover:not(:disabled) #{$track} {
-        animation: marquee-content 4s linear infinite;
+        animation: marquee-content 5s linear infinite;
     }
 }
 

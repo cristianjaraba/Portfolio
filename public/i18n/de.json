@@ -13,7 +13,7 @@
     "CONTACT": "Kontakt aufnehmen",
     "TICKER": {
       "OPEN_TO_WORK": "Offen für neue Aufgaben",
-      "REMOTE": "Remote verfügbar",
+      "REMOTE": "Remote oder vor Ort",
       "ROLE": "Full Stack Developer",
       "LOCATION": "Ansässig in Berlin"
     }
@@ -22,7 +22,7 @@
     "EYEBROW": "Wer ich bin",
     "HEADING": "Über mich",
     "INTRO": "Hey, ich bin Cristian. Ich baue Webanwendungen von Anfang bis Ende, von der Oberfläche, die man anklickt, bis zu den Daten, die sie füttern. Was mich immer wieder zum Code zurückbringt, ist der Moment, in dem eine Idee endlich so funktioniert, wie ich sie mir vorgestellt habe, und die nächste Idee, die sich daraus ergibt.",
-    "LOCATION": "Ansässig in Berlin, offen für Remote-Arbeit in ganz Europa und bereit umzuziehen, wenn das Team passt.",
+    "LOCATION": "Ansässig in Berlin, offen für Arbeit vor Ort oder remote in ganz Europa und bereit umzuziehen, wenn das Team passt.",
     "CURIOSITY": "Neugierig von Grund auf. Angular und TypeScript sind mein Zuhause, React und Vue stehen als Nächstes auf der Liste. Einen neuen Stack zu lernen gehört zum Job und ist kein Hindernis.",
     "PROBLEM_SOLVING": "Ich zerlege ein Problem, bis jeder Teil klein genug ist, um ihn zu durchdenken, und suche dann die einfachste Lösung, die trotzdem trägt. Analytisches Denken, Ausdauer und früh die richtigen Fragen zu stellen halten die Überraschungen klein."
   },

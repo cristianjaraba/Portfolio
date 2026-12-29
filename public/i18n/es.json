@@ -13,7 +13,7 @@
     "CONTACT": "Contacta conmigo",
     "TICKER": {
       "OPEN_TO_WORK": "Abierto a nuevos retos",
-      "REMOTE": "Disponible para trabajo remoto",
+      "REMOTE": "En remoto o presencial",
       "ROLE": "Full Stack Developer",
       "LOCATION": "Con base en Berlín"
     }
@@ -22,7 +22,7 @@
     "EYEBROW": "Quién soy",
     "HEADING": "Sobre mí",
     "INTRO": "Hola, soy Cristian. Construyo aplicaciones web de principio a fin, desde la interfaz que se toca hasta los datos que la alimentan. Lo que me hace volver al código es el momento en que una idea por fin se comporta como la había imaginado, y la siguiente idea que eso abre.",
-    "LOCATION": "Con base en Berlín, abierto al trabajo remoto en toda Europa y dispuesto a mudarme por el equipo adecuado.",
+    "LOCATION": "Con base en Berlín, abierto a trabajar de forma presencial o en remoto en toda Europa, y dispuesto a mudarme por el equipo adecuado.",
     "CURIOSITY": "Curioso por defecto. Angular y TypeScript son mi terreno, y React y Vue son lo siguiente en la lista. Aprender un stack nuevo es parte del trabajo, no un obstáculo.",
     "PROBLEM_SOLVING": "Descompongo un problema hasta que cada pieza es lo bastante pequeña para razonarla, y luego busco la solución más simple que siga aguantando. Pensamiento analítico, constancia y hacer las preguntas correctas a tiempo mantienen las sorpresas pequeñas."
   },

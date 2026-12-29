@@ -35,12 +35,12 @@ export class ProjectService {
                     technology: 'Angular',
                     svg: 'assets/icons/skills-green/Angular.svg'
                 }, {
-                    technology: 'Firebase',
-                    svg: 'assets/icons/skills-green/Firebase.svg'
+                    technology: 'Supabase',
+                    svg: 'assets/icons/skills-green/Supabase.svg'
                 }],
-                gitHubLink: 'https://github.com/cristianjaraba',
-                LiveTestLink: '',
-                screenShot: 'assets/images/screenshots/under-construction.png'
+                gitHubLink: 'https://github.com/cristianjaraba/Join',
+                LiveTestLink: 'https://tss9.duckdns.org/cristianjaraba/join',
+                screenShot: 'assets/images/screenshots/join.png'
             },
             {
                 projectName: 'El Pollo Loco',
@@ -56,7 +56,7 @@ export class ProjectService {
                     svg: 'assets/icons/skills-green/JavaScript.svg'
                 }],
                 gitHubLink: 'https://github.com/cristianjaraba/El-pollo-loco',
-                LiveTestLink: 'https://cristianjarabacastilla.developerakademie.net/el_pollo_loco/index.html',
+                LiveTestLink: 'https://tss9.duckdns.org/cristianjaraba/el_pollo_loco',
                 screenShot: 'assets/images/screenshots/el_pollo_loco.jpg'
             },
             {
@@ -76,7 +76,7 @@ export class ProjectService {
                     svg: 'assets/icons/skills-green/REST-API.svg'
                 }],
                 gitHubLink: 'https://github.com/cristianjaraba/Pokedex',
-                LiveTestLink: 'https://cristianjarabacastilla.developerakademie.net/Pokedex/index.html',
+                LiveTestLink: 'https://tss9.duckdns.org/cristianjaraba/pokédex',
                 screenShot: 'assets/images/screenshots/pokedex.jpg'
             }
         ];

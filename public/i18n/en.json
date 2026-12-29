@@ -13,7 +13,7 @@
     "CONTACT": "Contact me",
     "TICKER": {
       "OPEN_TO_WORK": "Open to work",
-      "REMOTE": "Available for remote work",
+      "REMOTE": "Remote or on-site",
       "ROLE": "Full Stack Developer",
       "LOCATION": "Based in Berlin"
     }
@@ -22,7 +22,7 @@
     "EYEBROW": "Who I am",
     "HEADING": "About me",
     "INTRO": "Hey, I'm Cristian. I build web applications end to end, from the interface people click on down to the data that feeds it. What keeps me coming back to code is the moment an idea finally behaves the way I pictured it, and the next idea that opens up.",
-    "LOCATION": "Based in Berlin, open to remote work across Europe and happy to relocate for the right team.",
+    "LOCATION": "Based in Berlin, open to on-site work or remote roles across Europe, and happy to relocate for the right team.",
     "CURIOSITY": "Curious by default. Angular and TypeScript are where I feel at home, and React and Vue are next on my list. Picking up a new stack is part of the job, not an obstacle.",
     "PROBLEM_SOLVING": "I break a problem down until every piece is small enough to reason about, then look for the simplest solution that still holds up. Analytical thinking, persistence and asking the right questions early keep the surprises small."
   },

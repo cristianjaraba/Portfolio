@@ -41,8 +41,14 @@ a.disabled {
         justify-content: flex-end;
         margin-bottom: 20px;
 
-        svg {
+        .close-btn {
+            background: transparent;
+            border: none;
+            padding: 0;
             cursor: pointer;
+        }
+
+        svg {
             transition: transform 0.2s ease-in-out;
 
             path {
@@ -135,6 +141,11 @@ a.disabled {
             gap: 5px;
             font-family: 'Karla';
             font-size: vars.$font-size-body;
+
+            @media (max-width: 360px) {
+                font-size: 1rem;
+            }
+
             @include mix.remove-link-style(white);
             transition: border 0.2s ease-in-out, color 0.2s ease-in-out;
 

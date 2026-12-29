@@ -203,3 +203,23 @@
         }
     }
 }
+
+// On the narrowest screens the row does not fit between the arrow and the
+// social icons, so the buttons are stacked, wide enough for the longest label.
+@media (max-width: 360px) {
+    .hero {
+
+        &__links-container {
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        &__marquee {
+            flex: none;
+            width: 100%;
+            max-width: 190px;
+            padding: 10px 14px;
+        }
+    }
+}

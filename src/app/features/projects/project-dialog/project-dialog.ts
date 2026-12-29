@@ -32,13 +32,17 @@ export class ProjectDialog {
     return current ? this.projectService.projects.indexOf(current) + 1 : null;
   }
 
-  /** Moves to the next project, wrapping around at the end of the list. */
+  /**
+   * Moves to the next project, wrapping around at the end of the list, and
+   * scrolls the dialog back to the top.
+   */
   updateCurrentProject() {
     const current = this.projectService.currentProject();
     if (!current) return;
     const projects = this.projectService.projects;
     const i = projects.indexOf(current);
     this.projectService.currentProject.set(projects[(i + 1) % projects.length]);
+    this.dialog().nativeElement.scrollTo({ top: 0 });
   }
 
   /** Opens the dialog as a modal. */
