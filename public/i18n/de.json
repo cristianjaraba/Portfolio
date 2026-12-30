@@ -8,22 +8,23 @@
     "PROJECTS": "Projekte"
   },
   "HERO": {
-    "ROLE": "Full Stack Developer",
+    "ROLE": "Frontend Developer",
     "CHECK_WORK": "Meine Arbeit ansehen",
     "CONTACT": "Kontakt aufnehmen",
     "TICKER": {
       "OPEN_TO_WORK": "Offen für neue Aufgaben",
       "REMOTE": "Remote oder vor Ort",
-      "ROLE": "Full Stack Developer",
+      "ROLE": "Frontend Developer",
+      "LEARNING": "Lerne gerade Backend",
       "LOCATION": "Ansässig in Berlin"
     }
   },
   "ABOUT": {
     "EYEBROW": "Wer ich bin",
     "HEADING": "Über mich",
-    "INTRO": "Hey, ich bin Cristian. Ich baue Webanwendungen von Anfang bis Ende, von der Oberfläche, die man anklickt, bis zu den Daten, die sie füttern. Was mich immer wieder zum Code zurückbringt, ist der Moment, in dem eine Idee endlich so funktioniert, wie ich sie mir vorgestellt habe, und die nächste Idee, die sich daraus ergibt.",
+    "INTRO": "Hey, ich bin Cristian. Ich bin Frontend Developer und baue Weboberflächen, vom ersten Layout bis zur Anbindung an die API, die sie mit Daten versorgt. Was mich immer wieder zum Code zurückbringt, ist der Moment, in dem eine Idee endlich so funktioniert, wie ich sie mir vorgestellt habe, und die nächste Idee, die sich daraus ergibt.",
     "LOCATION": "Ansässig in Berlin, offen für Arbeit vor Ort oder remote in ganz Europa und bereit umzuziehen, wenn das Team passt.",
-    "CURIOSITY": "Neugierig von Grund auf. Angular und TypeScript sind mein Zuhause, React und Vue stehen als Nächstes auf der Liste. Einen neuen Stack zu lernen gehört zum Job und ist kein Hindernis.",
+    "CURIOSITY": "Neugierig von Grund auf. Angular und TypeScript sind mein Zuhause, in meiner Umschulung lerne ich gerade Backend-Entwicklung, und React und Vue stehen auch auf der Liste. Einen neuen Stack zu lernen gehört zum Job und ist kein Hindernis.",
     "PROBLEM_SOLVING": "Ich zerlege ein Problem, bis jeder Teil klein genug ist, um ihn zu durchdenken, und suche dann die einfachste Lösung, die trotzdem trägt. Analytisches Denken, Ausdauer und früh die richtigen Fragen zu stellen halten die Überraschungen klein."
   },
   "SKILLS": {
@@ -70,7 +71,7 @@
     "HEADING_2": "zusammen",
     "SUBHEAD": "Du hast ein Problem zu lösen?",
     "TEXT": "Ich suche ein Team, in dem ich echte Features verantworten und von Menschen lernen kann, die weiter sind als ich. Erzähl mir, was du baust und was im Weg steht, und ich sage dir offen, wie ich helfen kann.",
-    "CTA": "Du brauchst einen Full Stack Developer?",
+    "CTA": "Du brauchst einen Frontend Developer?",
     "CTA_HIGHLIGHT": "Sprechen wir!",
     "LABEL": {
       "NAME": "Wie heißt du?",
@@ -97,7 +98,7 @@
     "ERROR": "Fehler beim Senden. Bitte versuche es erneut."
   },
   "FOOTER": {
-    "ROLE": "Full Stack Developer",
+    "ROLE": "Frontend Developer",
     "LOCATION": "Berlin, Deutschland",
     "LINKS": {
       "GITHUB": "GitHub",

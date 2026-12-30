@@ -8,33 +8,34 @@
     "PROJECTS": "Proyectos"
   },
   "HERO": {
-    "ROLE": "Full Stack Developer",
-    "CHECK_WORK": "Mira mi trabajo",
-    "CONTACT": "Contacta conmigo",
+    "ROLE": "Frontend Developer",
+    "CHECK_WORK": "Ver mi trabajo",
+    "CONTACT": "Contáctame",
     "TICKER": {
-      "OPEN_TO_WORK": "Abierto a nuevos retos",
-      "REMOTE": "En remoto o presencial",
-      "ROLE": "Full Stack Developer",
-      "LOCATION": "Con base en Berlín"
+      "OPEN_TO_WORK": "Disponible para trabajar",
+      "REMOTE": "Remoto o presencial",
+      "ROLE": "Frontend Developer",
+      "LEARNING": "Actualmente aprendiendo backend",
+      "LOCATION": "Vivo en Berlín"
     }
   },
   "ABOUT": {
     "EYEBROW": "Quién soy",
     "HEADING": "Sobre mí",
-    "INTRO": "Hola, soy Cristian. Construyo aplicaciones web de principio a fin, desde la interfaz que se toca hasta los datos que la alimentan. Lo que me hace volver al código es el momento en que una idea por fin se comporta como la había imaginado, y la siguiente idea que eso abre.",
-    "LOCATION": "Con base en Berlín, abierto a trabajar de forma presencial o en remoto en toda Europa, y dispuesto a mudarme por el equipo adecuado.",
-    "CURIOSITY": "Curioso por defecto. Angular y TypeScript son mi terreno, y React y Vue son lo siguiente en la lista. Aprender un stack nuevo es parte del trabajo, no un obstáculo.",
-    "PROBLEM_SOLVING": "Descompongo un problema hasta que cada pieza es lo bastante pequeña para razonarla, y luego busco la solución más simple que siga aguantando. Pensamiento analítico, constancia y hacer las preguntas correctas a tiempo mantienen las sorpresas pequeñas."
+    "INTRO": "Hola, soy Cristian, desarrollador frontend. Creo interfaces web, desde el primer diseño hasta la integración con APIs. Lo que más me engancha de programar es ese momento en que una idea por fin funciona como la había imaginado, y las ideas nuevas que surgen a partir de ahí.",
+    "LOCATION": "Vivo en Berlín. Puedo trabajar de forma presencial o en remoto en toda Europa, y no me importaría mudarme si encuentro el equipo adecuado.",
+    "CURIOSITY": "Soy curioso por naturaleza. Con Angular y TypeScript me siento como en casa, ahora estoy aprendiendo backend en la segunda parte de mi formación, y React y Vue también están en mi lista. Para mí, aprender tecnologías nuevas es parte del trabajo, no un obstáculo.",
+    "PROBLEM_SOLVING": "Divido cada problema en partes pequeñas y fáciles de entender, y luego busco la solución más sencilla que funcione bien a largo plazo. Pensar de forma analítica, ser constante y hacer las preguntas adecuadas desde el principio me ayuda a evitar sorpresas."
   },
   "SKILLS": {
     "EYEBROW": "Tecnologías",
     "HEADING": "Habilidades",
-    "INTRO": "Trabajo en todo el front end: HTML semántico, CSS moderno, TypeScript y Angular, conectados a APIs REST y datos en tiempo real. Me importan el marcado accesible, unos límites claros entre componentes y un código que la siguiente persona pueda leer. El desarrollo web se mueve rápido, así que aprender forma parte de mi rutina y no es algo que encaje después.",
+    "INTRO": "Trabajo en todas las áreas del frontend: HTML semántico, CSS moderno, TypeScript y Angular, con conexión a APIs REST y datos en tiempo real. Doy importancia a la accesibilidad, a los componentes bien delimitados y a un código que cualquier compañero pueda entender. El desarrollo web avanza rápido, por eso aprender forma parte de mi día a día.",
     "QUESTION": "¿Necesitas",
     "QUESTION_HIGHLIGHT": "otra tecnología?",
-    "INVITE": "Escríbeme. Me gusta trabajar más allá de lo que ya sé, y aprendo herramientas nuevas rápido.",
-    "CTA": "Hablamos",
-    "LEARNING": "Lo siguiente que quiero aprender",
+    "INVITE": "Escríbeme. Me gusta ir más allá de lo que ya conozco y aprendo rápido a usar herramientas nuevas.",
+    "CTA": "Hablemos",
+    "LEARNING": "Lo próximo que quiero aprender",
     "ITEMS": {
       "HTML": "HTML",
       "CSS": "CSS",
@@ -45,17 +46,17 @@
       "GIT": "Git",
       "MATERIAL_DESIGN": "Material Design",
       "SCRUM": "Scrum",
-      "GROWTH_MINDSET": "Mentalidad de crecimiento"
+      "GROWTH_MINDSET": "Ganas de aprender"
     }
   },
   "PROJECTS": {
     "EYEBROW": "Portfolio",
     "HEADING": "Proyectos destacados",
-    "INTRO": "Una selección de lo que he construido. Abre cualquier proyecto para ver qué hace, sobre qué stack funciona y dónde está el código.",
+    "INTRO": "Una selección de mis proyectos. Abre cualquiera para ver qué hace, con qué tecnologías está hecho y dónde encontrar el código.",
     "ITEMS": {
-      "JOIN": "Gestor de tareas basado en el principio Kanban. Crea tareas, muévelas entre columnas arrastrando y asígnalas a categorías y a miembros del equipo.",
-      "EL_POLLO_LOCO": "Juego de plataformas con una arquitectura orientada a objetos. Ayuda a Pepe a reunir monedas y botellas de tabasco para enfrentarse a la gallina loca.",
-      "POKEDEX": "Pokédex construida sobre la PokéAPI. Explora Pokémon en tarjetas con carga progresiva, búscalos por nombre y abre cualquiera para ver sus estadísticas y navegar entre ellos."
+      "JOIN": "Gestor de tareas basado en el método Kanban. Crea tareas, arrástralas de una columna a otra y asígnales categorías y miembros del equipo.",
+      "EL_POLLO_LOCO": "Juego de plataformas programado con orientación a objetos. Ayuda a Pepe a recoger monedas y botellas de tabasco para enfrentarse a la gallina loca.",
+      "POKEDEX": "Pokédex creada con la PokéAPI. Explora las tarjetas de Pokémon, que se van cargando poco a poco, búscalos por nombre y abre cualquiera para ver sus estadísticas y pasar de uno a otro."
     },
     "DIALOG": {
       "NEXT": "Siguiente proyecto",
@@ -68,36 +69,36 @@
     "EYEBROW": "Contacto",
     "HEADING_1": "Trabajemos",
     "HEADING_2": "juntos",
-    "SUBHEAD": "¿Tienes un problema que resolver?",
-    "TEXT": "Busco un equipo en el que pueda responsabilizarme de funcionalidades reales y seguir aprendiendo de gente que va por delante. Cuéntame qué estás construyendo y qué se interpone, y te diré con honestidad cómo puedo ayudar.",
-    "CTA": "¿Necesitas un Full Stack Developer?",
-    "CTA_HIGHLIGHT": "¡Hablamos!",
+    "SUBHEAD": "¿Tienes un problema por resolver?",
+    "TEXT": "Busco un equipo en el que pueda encargarme de funcionalidades reales y seguir aprendiendo de gente con más experiencia. Cuéntame qué estás desarrollando y qué dificultades tienes, y te diré con sinceridad cómo puedo ayudarte.",
+    "CTA": "¿Necesitas un Frontend Developer?",
+    "CTA_HIGHLIGHT": "¡Hablemos!",
     "LABEL": {
       "NAME": "¿Cómo te llamas?",
       "EMAIL": "¿Cuál es tu correo?",
       "MESSAGE": "¿En qué puedo ayudarte?"
     },
     "PLACEHOLDER": {
-      "NAME": "Aquí va tu nombre",
+      "NAME": "Escribe aquí tu nombre",
       "EMAIL": "tucorreo@email.com",
       "MESSAGE": "Hola Cristian, me interesa..."
     },
     "HINT": {
       "NAME": "¡Ups! Falta tu nombre",
       "EMAIL_REQUIRED": "¡Ups! Tu correo es obligatorio",
-      "EMAIL_INVALID": "¡Ups! Este correo no parece válido",
-      "MESSAGE": "¡Ups! Dime qué necesitas"
+      "EMAIL_INVALID": "¡Ups! Este correo no es válido",
+      "MESSAGE": "¡Ups! Cuéntame qué necesitas"
     },
     "PRIVACY_BEFORE": "He leído la",
     "PRIVACY_LINK": "política de privacidad",
-    "PRIVACY_AFTER": "y acepto el tratamiento de mis datos descrito en ella.",
+    "PRIVACY_AFTER": "y acepto el tratamiento de mis datos tal como se describe en ella.",
     "PRIVACY_ERROR": "Acepta la política de privacidad",
     "SUBMIT": "Di hola ;)",
     "SUCCESS": "¡Mensaje enviado!",
-    "ERROR": "Error al enviar. Inténtalo de nuevo."
+    "ERROR": "No se ha podido enviar el mensaje. Inténtalo de nuevo."
   },
   "FOOTER": {
-    "ROLE": "Full Stack Developer",
+    "ROLE": "Frontend Developer",
     "LOCATION": "Berlín, Alemania",
     "LINKS": {
       "GITHUB": "GitHub",

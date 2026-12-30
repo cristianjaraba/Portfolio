@@ -8,22 +8,23 @@
     "PROJECTS": "Projects"
   },
   "HERO": {
-    "ROLE": "Full Stack Developer",
+    "ROLE": "Frontend Developer",
     "CHECK_WORK": "Check my work",
     "CONTACT": "Contact me",
     "TICKER": {
       "OPEN_TO_WORK": "Open to work",
       "REMOTE": "Remote or on-site",
-      "ROLE": "Full Stack Developer",
+      "ROLE": "Frontend Developer",
+      "LEARNING": "Currently learning backend",
       "LOCATION": "Based in Berlin"
     }
   },
   "ABOUT": {
     "EYEBROW": "Who I am",
     "HEADING": "About me",
-    "INTRO": "Hey, I'm Cristian. I build web applications end to end, from the interface people click on down to the data that feeds it. What keeps me coming back to code is the moment an idea finally behaves the way I pictured it, and the next idea that opens up.",
+    "INTRO": "Hey, I'm Cristian. I'm a front end developer and I build web interfaces, from the first layout to connecting the API that feeds them with data. What keeps me coming back to code is the moment an idea finally behaves the way I pictured it, and the next idea that opens up.",
     "LOCATION": "Based in Berlin, open to on-site work or remote roles across Europe, and happy to relocate for the right team.",
-    "CURIOSITY": "Curious by default. Angular and TypeScript are where I feel at home, and React and Vue are next on my list. Picking up a new stack is part of the job, not an obstacle.",
+    "CURIOSITY": "Curious by default. Angular and TypeScript are where I feel at home, I'm currently learning back end development as the second part of my retraining program, and React and Vue are on my list too. Picking up a new stack is part of the job, not an obstacle.",
     "PROBLEM_SOLVING": "I break a problem down until every piece is small enough to reason about, then look for the simplest solution that still holds up. Analytical thinking, persistence and asking the right questions early keep the surprises small."
   },
   "SKILLS": {
@@ -70,7 +71,7 @@
     "HEADING_2": "together",
     "SUBHEAD": "Got a problem to solve?",
     "TEXT": "I am looking for a team where I can own real features and keep learning from people who are further along than me. Tell me what you are building and what is in the way, and I will tell you honestly how I can help.",
-    "CTA": "Need a Full Stack developer?",
+    "CTA": "Need a Frontend Developer?",
     "CTA_HIGHLIGHT": "Let's talk!",
     "LABEL": {
       "NAME": "What's your name?",
@@ -97,7 +98,7 @@
     "ERROR": "Something went wrong while sending. Please try again."
   },
   "FOOTER": {
-    "ROLE": "Full Stack Developer",
+    "ROLE": "Frontend Developer",
     "LOCATION": "Berlin, Germany",
     "LINKS": {
       "GITHUB": "GitHub",
