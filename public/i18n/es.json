@@ -92,7 +92,9 @@
     "PRIVACY_LINK": "política de privacidad",
     "PRIVACY_AFTER": "y acepto el tratamiento de mis datos descrito en ella.",
     "PRIVACY_ERROR": "Acepta la política de privacidad",
-    "SUBMIT": "Di hola ;)"
+    "SUBMIT": "Di hola ;)",
+    "SUCCESS": "¡Mensaje enviado!",
+    "ERROR": "Error al enviar. Inténtalo de nuevo."
   },
   "FOOTER": {
     "ROLE": "Full Stack Developer",
@@ -164,7 +166,7 @@
       },
       "FORM": {
         "HEADING": "Formulario de contacto y correo electrónico",
-        "BODY": "El formulario de contacto solicita su nombre, su dirección de correo electrónico y su mensaje. Estos datos se utilizan únicamente para responder a su consulta, sobre la base del art. 6.1.a y f del RGPD, y se suprimen una vez resuelta la consulta y siempre que no exista una obligación de conservación. Presta su consentimiento mediante la casilla del formulario y puede retirarlo en cualquier momento por correo electrónico, con efectos para el futuro. Lo mismo se aplica si me escribe directamente."
+        "BODY": "El formulario de contacto solicita su nombre, su dirección de correo electrónico y su mensaje. Estos datos se utilizan únicamente para responder a su consulta, sobre la base del art. 6.1.a y f del RGPD, y se suprimen una vez resuelta la consulta y siempre que no exista una obligación de conservación. Presta su consentimiento mediante la casilla del formulario y puede retirarlo en cualquier momento por correo electrónico, con efectos para el futuro. Lo mismo se aplica si me escribe directamente. Para recibir y almacenar los envíos utilizo el servicio Formdall (Daniel Proschko, Bahnhofstr. 8, 82216 Maisach, Alemania), con el que existe un contrato de encargo del tratamiento conforme al art. 28 del RGPD. Los contenidos se tratan en servidores ubicados en Alemania y se almacenan cifrados. Su dirección IP se trata brevemente para prevenir el spam (art. 6.1.f del RGPD) y solo se guarda junto al envío como un valor hash que cambia a diario. Formdall elimina los envíos a los 14 días; pueden permanecer en copias de seguridad cifradas hasta 35 días más. Además, recibo su consulta por correo electrónico. Encontrará más información en la política de privacidad de Formdall:"
       },
       "COOKIES": {
         "HEADING": "Cookies, analítica y tipografías",
@@ -180,6 +182,6 @@
       }
     },
     "QUESTIONS": "Para cualquier pregunta o notificación, puede escribirme a",
-    "DATE": "Fecha: 7 de octubre de 2026"
+    "DATE": "Fecha: 30 de diciembre de 2026"
   }
 }

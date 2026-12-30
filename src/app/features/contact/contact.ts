@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { RouterLink } from '@angular/router';
+import { HttpClient } from '@angular/common/http';
 
 /**
  * Contact section with the reactive contact form.
@@ -36,8 +37,16 @@ export class Contact {
     }),
     privacyPolicy: new FormControl(false, {
       validators: [Validators.requiredTrue]
-    })
+    }),
+    /** Honeypot: stays empty for humans, bots tend to fill it in. */
+    _url: new FormControl('')
   });
+
+  /** HTTP client that sends the form data to Formdall. */
+  private http = inject(HttpClient);
+
+  /** State of the submission; drives the submit button and the feedback message. */
+  status = signal<'idle' | 'sending' | 'ok' | 'error'>('idle');
 
   /** Placeholder key of the name field, swapped for a hint while invalid. */
   namePlaceholder = 'CONTACT.PLACEHOLDER.NAME';
@@ -83,7 +92,8 @@ export class Contact {
    * Handles the form submit.
    *
    * An invalid form is marked as touched and every placeholder hint is
-   * refreshed; a valid form is reset.
+   * refreshed; a valid form is sent to Formdall and only reset once the
+   * request has succeeded, so nothing typed is lost on an error.
    */
   formSubmit() {
     if (this.userform.invalid) {
@@ -93,6 +103,19 @@ export class Contact {
       this.checkMessage();
       return;
     }
-    this.userform.reset();
+    this.status.set('sending');
+    const { firstName, email, message, _url } = this.userform.value;
+
+    this.http.post(
+      'https://api.formdall.de/api/v1/f/xvEsVs5yuIBlhQGoFNyBHm13iGZn4IA8TfyHo7gh',
+      { name: firstName, email, message, _url: _url ?? '' },
+      { headers: { Accept: 'application/json' } }
+    ).subscribe({
+      next: () => {
+        this.status.set('ok');
+        this.userform.reset();
+      },
+      error: () => this.status.set('error')
+    });
   }
 }

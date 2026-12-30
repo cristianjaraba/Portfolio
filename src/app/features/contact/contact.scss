@@ -129,6 +129,27 @@
         background: transparent;
         margin: auto;
         margin-top: 25px;
+
+        &:disabled {
+            opacity: 0.5;
+        }
+    }
+
+    &__status {
+        max-width: 100%;
+        margin-top: 1rem;
+        font-family: 'Karla';
+        font-size: vars.$font-size-body;
+        text-align: center;
+        overflow-wrap: anywhere;
+
+        &--success {
+            color: vars.$primary-green;
+        }
+
+        &--error {
+            color: vars.$primary-red;
+        }
     }
 
     &__marquee{

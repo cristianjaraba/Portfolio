@@ -60,7 +60,7 @@ export class ProjectService {
                 screenShot: 'assets/images/screenshots/el_pollo_loco.jpg'
             },
             {
-                projectName: 'Pokedex',
+                projectName: 'Pokédex',
                 descriptionKey: 'PROJECTS.ITEMS.POKEDEX',
                 technologies: [{
                     technology: 'HTML',

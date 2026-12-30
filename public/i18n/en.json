@@ -92,7 +92,9 @@
     "PRIVACY_LINK": "privacy policy",
     "PRIVACY_AFTER": "and agree to the processing of my data as outlined.",
     "PRIVACY_ERROR": "Please accept the privacy policy",
-    "SUBMIT": "Say Hello ;)"
+    "SUBMIT": "Say Hello ;)",
+    "SUCCESS": "Message sent!",
+    "ERROR": "Something went wrong while sending. Please try again."
   },
   "FOOTER": {
     "ROLE": "Full Stack Developer",
@@ -164,7 +166,7 @@
       },
       "FORM": {
         "HEADING": "Contact form and email",
-        "BODY": "The contact form asks for your name, your email address and your message. That data is used solely to answer your enquiry, on the basis of Art. 6 (1) (a) and (f) GDPR, and is deleted once the enquiry is settled and no retention obligation applies. You give your consent through the checkbox in the form and may withdraw it at any time by email, with effect for the future. The same applies if you write to me directly."
+        "BODY": "The contact form asks for your name, your email address and your message. That data is used solely to answer your enquiry, on the basis of Art. 6 (1) (a) and (f) GDPR, and is deleted once the enquiry is settled and no retention obligation applies. You give your consent through the checkbox in the form and may withdraw it at any time by email, with effect for the future. The same applies if you write to me directly. To receive and store submissions I use the service Formdall (Daniel Proschko, Bahnhofstr. 8, 82216 Maisach, Germany), with which a data processing agreement under Art. 28 GDPR is in place. The contents are processed on servers in Germany and stored in encrypted form. Your IP address is processed briefly to prevent spam (Art. 6 (1) (f) GDPR) and is stored with the submission only as a hash value that changes daily. Formdall deletes submissions after 14 days; they may remain in encrypted backups for up to 35 further days. I also receive your enquiry by email. Further information can be found in Formdall's privacy policy:"
       },
       "COOKIES": {
         "HEADING": "Cookies, analytics and fonts",
@@ -180,6 +182,6 @@
       }
     },
     "QUESTIONS": "For any questions or notices, please contact me at",
-    "DATE": "Date: October 07, 2026"
+    "DATE": "Date: December 30, 2026"
   }
 }

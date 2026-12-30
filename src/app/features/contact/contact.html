@@ -1,59 +1,69 @@
 <section id="contact" class="contact">
-    <div class="contact__wrapper">
-      <div class="contact__text-container">
-        <p class="contact__eyebrow">{{ 'CONTACT.EYEBROW' | translate }}</p>
-        <h2 class="contact__heading">{{ 'CONTACT.HEADING_1' | translate }}<br>{{ 'CONTACT.HEADING_2' | translate }}</h2>
-        <p class="contact__subhead">{{ 'CONTACT.SUBHEAD' | translate }}</p>
-        <p class="contact__text">{{ 'CONTACT.TEXT' | translate }}</p>
-        <p class="contact__text">
-            {{ 'CONTACT.CTA' | translate }} <span>{{ 'CONTACT.CTA_HIGHLIGHT' | translate }}</span>
-        </p>
-    </div>
-  <form class="contact__form" [formGroup]="userform" (ngSubmit)="formSubmit()">
-
-    <div class="contact__field">
-      <label class="contact__label" for="name">{{ 'CONTACT.LABEL.NAME' | translate }}</label>
-      <input class="contact__input" id="name" type="text" formControlName="firstName"
-        [placeholder]="namePlaceholder | translate"
-        (blur)="checkName()"
-        [class.contact__input--error]="userform.controls.firstName.touched && userform.controls.firstName.invalid" />
+  <div class="contact__wrapper">
+    <div class="contact__text-container">
+      <p class="contact__eyebrow">{{ 'CONTACT.EYEBROW' | translate }}</p>
+      <h2 class="contact__heading">{{ 'CONTACT.HEADING_1' | translate }}<br>{{ 'CONTACT.HEADING_2' | translate }}</h2>
+      <p class="contact__subhead">{{ 'CONTACT.SUBHEAD' | translate }}</p>
+      <p class="contact__text">{{ 'CONTACT.TEXT' | translate }}</p>
+      <p class="contact__text">
+        {{ 'CONTACT.CTA' | translate }} <span>{{ 'CONTACT.CTA_HIGHLIGHT' | translate }}</span>
+      </p>
     </div>
 
-    <div class="contact__field">
-      <label class="contact__label" for="email">{{ 'CONTACT.LABEL.EMAIL' | translate }}</label>
-      <input class="contact__input" id="email" type="text" formControlName="email"
-        [placeholder]="emailPlaceholder | translate"
-        (blur)="checkEmail()"
-        [class.contact__input--error]="userform.controls.email.touched && userform.controls.email.invalid" />
-    </div>
+    <form class="contact__form" [formGroup]="userform" (ngSubmit)="formSubmit()">
 
-    <div class="contact__field">
-      <label class="contact__label" for="message">{{ 'CONTACT.LABEL.MESSAGE' | translate }}</label>
-      <input class="contact__input" id="message" type="text" formControlName="message"
-        [placeholder]="messagePlaceholder | translate"
-        (blur)="checkMessage()"
-        [class.contact__input--error]="userform.controls.message.touched && userform.controls.message.invalid" />
-    </div>
+      <div class="contact__field">
+        <label class="contact__label" for="name">{{ 'CONTACT.LABEL.NAME' | translate }}</label>
+        <input class="contact__input" id="name" type="text" formControlName="firstName"
+          [placeholder]="namePlaceholder | translate"
+          (blur)="checkName()"
+          [class.contact__input--error]="userform.controls.firstName.touched && userform.controls.firstName.invalid" />
+      </div>
 
-    <div class="contact__privacy">
-      <input class="contact__checkbox" id="privacy-policy" type="checkbox" formControlName="privacyPolicy">
-      <label class="contact__privacy-text" for="privacy-policy">
-        {{ 'CONTACT.PRIVACY_BEFORE' | translate }}
-        <a [routerLink]="'/imprint'" fragment="privacy">{{ 'CONTACT.PRIVACY_LINK' | translate }}</a>
-        {{ 'CONTACT.PRIVACY_AFTER' | translate }}
-      </label>
-    </div>
-    @if (userform.controls.privacyPolicy.touched && userform.controls.privacyPolicy.invalid) {
-      <span class="contact__error">{{ 'CONTACT.PRIVACY_ERROR' | translate }}</span>
-    }
+      <div class="contact__field">
+        <label class="contact__label" for="email">{{ 'CONTACT.LABEL.EMAIL' | translate }}</label>
+        <input class="contact__input" id="email" type="text" formControlName="email"
+          [placeholder]="emailPlaceholder | translate"
+          (blur)="checkEmail()"
+          [class.contact__input--error]="userform.controls.email.touched && userform.controls.email.invalid" />
+      </div>
 
-    <button class="contact__button contact__marquee" [disabled]="userform.invalid" type="submit">
+      <div class="contact__field">
+        <label class="contact__label" for="message">{{ 'CONTACT.LABEL.MESSAGE' | translate }}</label>
+        <input class="contact__input" id="message" type="text" formControlName="message"
+          [placeholder]="messagePlaceholder | translate"
+          (blur)="checkMessage()"
+          [class.contact__input--error]="userform.controls.message.touched && userform.controls.message.invalid" />
+      </div>
+
+      <div class="contact__privacy">
+        <input class="contact__checkbox" id="privacy-policy" type="checkbox" formControlName="privacyPolicy">
+        <label class="contact__privacy-text" for="privacy-policy">
+          {{ 'CONTACT.PRIVACY_BEFORE' | translate }}
+          <a [routerLink]="'/imprint'" fragment="privacy">{{ 'CONTACT.PRIVACY_LINK' | translate }}</a>
+          {{ 'CONTACT.PRIVACY_AFTER' | translate }}
+        </label>
+      </div>
+      @if (userform.controls.privacyPolicy.touched && userform.controls.privacyPolicy.invalid) {
+        <span class="contact__error">{{ 'CONTACT.PRIVACY_ERROR' | translate }}</span>
+      }
+
+      <!-- Honeypot: hidden from users, must stay empty -->
+      <input type="text" formControlName="_url" tabindex="-1" autocomplete="off"
+        aria-hidden="true" style="position: absolute; left: -9999px">
+
+      <button class="contact__button contact__marquee" [disabled]="userform.invalid || status() === 'sending'" type="submit">
         <div class="contact__marquee-track">
-            <div class="contact__marquee-content">
-                <span>{{ 'CONTACT.SUBMIT' | translate }}</span>
-            </div>
+          <div class="contact__marquee-content">
+            <span>{{ 'CONTACT.SUBMIT' | translate }}</span>
+          </div>
         </div>
-    </button>
-  </form>
-    </div>
+      </button>
+      @if (status() === 'ok') {
+        <p class="contact__status contact__status--success" role="status">{{ 'CONTACT.SUCCESS' | translate }}</p>
+      } @else if (status() === 'error') {
+        <p class="contact__status contact__status--error" role="alert">{{ 'CONTACT.ERROR' | translate }}</p>
+      }
+    </form>
+  </div>
 </section>
